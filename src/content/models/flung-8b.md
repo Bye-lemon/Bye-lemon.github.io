@@ -6,7 +6,7 @@ modalities_in: ["text"]
 modalities_out: ["text"]
 languages: ["en"]
 domains: []
-role: "research"
+role: "chat"
 architecture: "diffusion"
 training_stage: ["pretrained", "sft", "distillation", "rlhf"]
 access: "open-weights"

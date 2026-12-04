@@ -7,7 +7,7 @@ modalities_out: ["text"]
 languages: ["en"]
 domains: []
 role: "application"
-architecture: "encoder"
+architecture: "dense"
 training_stage: ["pretrained", "sft"]
 access: "open-weights"
 status: "stable"

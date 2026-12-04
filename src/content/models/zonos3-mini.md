@@ -1,6 +1,6 @@
 ---
 name: "ZONOS3-Mini"
-category: "audio"
+category: "multimodal"
 tasks: ["tts"]
 modalities_in: ["text"]
 modalities_out: ["audio"]

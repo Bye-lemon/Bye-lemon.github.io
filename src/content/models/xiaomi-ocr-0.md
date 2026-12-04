@@ -1,7 +1,7 @@
 ---
 name: "Xiaomi-OCR-0"
 category: "multimodal"
-tasks: ["ocr", "visual-question-answering"]
+tasks: ["ocr"]
 modalities_in: ["image"]
 modalities_out: ["text"]
 languages: ["zh", "en"]

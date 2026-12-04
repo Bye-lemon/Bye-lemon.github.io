@@ -1,7 +1,7 @@
 ---
 name: "OvisOCR3"
 category: "multimodal"
-tasks: ["ocr", "visual-question-answering"]
+tasks: ["ocr", "qa"]
 modalities_in: ["image", "text"]
 modalities_out: ["text"]
 languages: ["multilingual"]

@@ -11,7 +11,7 @@ architecture: "transformer"
 training_stage: ["pretrained"]
 access: "open-weights"
 status: "stable"
-size_class: "unknown"
+size_class: ""
 params: ""
 context_length: "2M+"
 family: "CI (Continuous Intelligence)"

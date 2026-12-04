@@ -11,7 +11,7 @@ architecture: "moe"
 training_stage: ["pretrained", "sft"]
 access: "open-weights"
 status: "stable"
-size_class: ">100B"
+size_class: ">1T"
 params: "1T（激活 49B，含嵌入 52B）"
 context_length: "1M"
 family: "Mistral Large"

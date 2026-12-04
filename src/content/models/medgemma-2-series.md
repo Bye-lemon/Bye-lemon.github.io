@@ -16,7 +16,7 @@ params: "E4B：~8B 含分层嵌入（有效 ~4.5B）；26B-A4B：25.2B（激活 
 context_length: "128K"
 family: "Gemma"
 base: "Gemma 4"
-license: "Model-Specific"
+license: "Gemma"
 author: "Google"
 updated: "2026-12-04"
 published: "2026-12"

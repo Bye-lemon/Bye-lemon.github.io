@@ -5,7 +5,7 @@ tasks: ["chat", "classification", "forecasting"]
 modalities_in: ["text"]
 modalities_out: ["text"]
 languages: ["ja"]
-domains: []
+domains: ["finance"]
 role: "application"
 architecture: "moe"
 training_stage: ["pretrained", "sft"]

@@ -1,6 +1,6 @@
 ---
 name: "MuScriptor Series"
-category: "audio"
+category: "speech"
 tasks: ["music"]
 modalities_in: ["audio"]
 modalities_out: ["text"]

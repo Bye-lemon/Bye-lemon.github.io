@@ -11,7 +11,7 @@ architecture: "transformer"
 training_stage: ["pretrained", "sft", "rlhf"]
 access: "open-weights"
 status: "stable"
-size_class: "<1B~10-100B"
+size_class: "1-10B"
 params: "4.2B（4B 系）/ 32B"
 context_length: ""
 family: "DuplexJev"

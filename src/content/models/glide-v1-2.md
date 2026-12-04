@@ -8,7 +8,7 @@ languages: ["en"]
 domains: []
 role: "application"
 architecture: "transformer"
-training_stage: ["pretrained", "sft", "distill"]
+training_stage: ["pretrained", "sft"]
 access: "open-weights"
 status: "stable"
 size_class: "<1B"

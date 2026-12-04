@@ -1,7 +1,7 @@
 ---
 name: "MiniCPM-OCR-1.0"
 category: "multimodal"
-tasks: ["ocr", "extraction"]
+tasks: ["ocr", "document-extraction"]
 modalities_in: ["image"]
 modalities_out: ["text"]
 languages: ["zh", "en"]

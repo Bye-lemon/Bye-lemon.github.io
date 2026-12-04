@@ -304,6 +304,10 @@
           logo: https://huggingface.co/favicon.ico
           url: https://huggingface.co/spaces/AxiomicLabs/Open_SLM_Leaderboard
           description: 开源小语言模型榜单，按 Intelligence Index 评分，追踪 <150M、<100M、<50M、<10M、<3M 各参数档位的历史领先者。
+        - title: ParseBench
+          logo: https://www.parsebench.ai/favicon.ico
+          url: https://www.parsebench.ai/
+          description: 文档解析评测榜单，4000+ 页、6 维度、140+ 错误类型，按错误严重度加权计分。
 
 
 - taxonomy: 开发相关

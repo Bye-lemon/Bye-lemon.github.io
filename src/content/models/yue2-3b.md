@@ -1,6 +1,6 @@
 ---
 name: "YuE2-3B"
-category: "audio"
+category: "generation"
 tasks: ["music", "audio-generation"]
 modalities_in: ["text"]
 modalities_out: ["audio"]

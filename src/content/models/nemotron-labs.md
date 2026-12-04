@@ -6,7 +6,7 @@ modalities_in: ["text", "audio"]
 modalities_out: ["text"]
 languages: ["en"]
 domains: []
-role: "research"
+role: "application"
 architecture: "hybrid"
 training_stage: ["pretrained", "sft"]
 access: "open-weights"

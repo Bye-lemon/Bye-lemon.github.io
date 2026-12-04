@@ -48,6 +48,10 @@ Haru-4B 是独立研究员（higurashi-ai / Melte）的**低延迟多语言全�
 
 - 端到端连续建模（非级联 ASR→LM→TTS）；训练细节见技术博客（blog.higurashi.ai/melte/haru4b/）。
 
+## 模型家族
+
+- **Haru-122B-A10B-Preview**（2026-12）：122B MoE 旗舰版，继续预训练自 Qwen3.5-122B-A10B，同构 7.5Hz 帧布局，BF16 约 247GB / NVFP4 单卡 Blackwell / GGUF。见 `haru-122b-a10b-preview`。
+
 ## 关键技术
 
 - **单位置多模态求和**：用户音频 + 模型音频 + 模型文本共享 LM 一个位置，实现真正的同时听说。

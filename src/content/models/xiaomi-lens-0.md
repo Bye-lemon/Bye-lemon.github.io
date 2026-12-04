@@ -1,7 +1,7 @@
 ---
 name: "Xiaomi-Lens-0"
 category: "multimodal"
-tasks: ["grounding", "segmentation", "visual-question-answering"]
+tasks: ["detection", "segmentation", "qa"]
 modalities_in: ["image", "text"]
 modalities_out: ["text", "image"]
 languages: ["zh", "en"]

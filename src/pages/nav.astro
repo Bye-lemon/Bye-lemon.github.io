@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { pageAliases } from '../data/aliases';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import fs from 'node:fs';
 
 const groups = (yaml.load(fs.readFileSync('src/data/nav.yml', 'utf8')) as any[]) || [];

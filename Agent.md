@@ -191,11 +191,12 @@ CI 结构：
 
 | 工作流 | 触发 | 做什么 |
 | --- | --- | --- |
-| `deploy.yml` | push 到 `src` | 单 job：`npm ci` → `npm run build` → 上传 `dist/` 并发布 Pages。concurrency 按 commit 隔离，每个提交都会完整跑完，不会互相顶掉 |
-| `ci.yml` | PR → `src` | 只构建、不发布。只改文档时跳过构建，但 job 本身照常执行，必需检查一定会报告结果 |
+| `ci.yml` | push 到 `src` / PR → `src` | 只执行 `npm ci` → `npm run build`，不发布。只改文档的 PR 跳过构建，但 job 本身照常执行，必需检查一定会报告结果 |
 
-- `README.md`、`Agent.md`、`docs/**`、`.github/ISSUE_TEMPLATE/**` 的改动不触发 `deploy.yml`（paths-ignore）
-- 同一 PR 连续推送会取消旧运行（`cancel-in-progress`），只保留最新一次；`src` 上不取消
+正式发布由 Cloudflare Workers Builds 负责：监听 `src`，执行 `npm run build` → `npx wrangler deploy`，发布 `dist/`。
+
+- `README.md`、`Agent.md`、`docs/**`、`.github/ISSUE_TEMPLATE/**` 的改动不触发 `src` 推送检查或 Cloudflare 发布
+- 同一 PR 连续推送会取消旧检查（`cancel-in-progress`），只保留最新一次；`src` 上不取消
 - `models:normalize` / `models:audit` 会直接改工作区文件，因此不进 CI，只在本地手动跑
 
 ### 5.1 依赖升级（尤其是 astro 大版本）

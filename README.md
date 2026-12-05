@@ -92,15 +92,11 @@ npm run models:audit                   # 生成 docs/model-audit.md
 
 ## 部署
 
-推送到 `src` 分支即触发 GitHub Actions（`.github/workflows/deploy.yml`）：
+推送到 `src` 分支后，由 Cloudflare Workers Builds 执行 `npm run build` 和 `npx wrangler deploy`，将 `dist/` 发布到 Cloudflare Workers。
 
-1. `npm ci --no-audit --no-fund`
-2. `npm run build`
-3. 上传 `dist/` 并用 `actions/deploy-pages` 发布到 GitHub Pages（构建与发布在同一个 job 内完成，省掉两个 job 之间的调度空档）
+GitHub Actions（`.github/workflows/ci.yml`）只负责 CI，不再发布 GitHub Pages：`src` 推送和 PR 均执行 `npm ci --no-audit --no-fund` 与 `npm run build`。只改文档的 PR 会跳过构建，但检查本身仍会报告结果，不会把 PR 卡在「等待状态」。
 
-PR 走 `.github/workflows/ci.yml`：只构建、不发布；只改文档的 PR 会跳过构建，但检查本身仍会报告结果，不会把 PR 卡在「等待状态」。
-
-只改 `README.md`、`Agent.md`、`docs/**`、`.github/ISSUE_TEMPLATE/**` 时不触发部署；同一 PR 连续推送会取消旧运行，只保留最新一次。
+只改 `README.md`、`Agent.md`、`docs/**`、`.github/ISSUE_TEMPLATE/**` 时不触发 `src` 推送检查或 Cloudflare 发布；同一 PR 连续推送会取消旧检查，只保留最新一次。
 
 本地预览与线上构建一致；`dist/`、`.cache/`、`node_modules/` 不提交。
 

@@ -20,7 +20,7 @@
     "astro": "^7.4.13",
     "flexsearch": "^0.8.212",
     "jieba-wasm": "^2.4.0",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^5.5.0",
     "katex": "^0.19.1",
     "marked": "^18.3.0",
     "pinyin": "^4.0.0",

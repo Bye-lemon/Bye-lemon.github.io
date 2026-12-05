@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import { slugOf, dateOf } from '../lib/posts';
 import { createRequire } from 'node:module';
 import fs from 'node:fs';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 
 const require = createRequire(import.meta.url);
 

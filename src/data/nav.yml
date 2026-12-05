@@ -46,6 +46,10 @@
       logo: https://static.zhihu.com/heifetz/favicon.ico
       url: https://www.zhihu.com/
       description: ''
+    - title: Gravatar
+      logo: https://gravatar.com/favicon.ico
+      url: https://gravatar.com/
+      description: Automattic 全球头像服务，管理跨站点通用头像与公开资料
 
 
 - taxonomy: AI 相关

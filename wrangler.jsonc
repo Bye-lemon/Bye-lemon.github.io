@@ -4,8 +4,10 @@
   "workers_dev": true,
   "preview_urls": true,
   "previews": {},
+  "main": "./worker.js",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
   }
 }

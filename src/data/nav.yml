@@ -148,6 +148,10 @@
           logo: https://img.alicdn.com/tfs/TB1_ZXuNcfpK1RjSZFOXXa6nFXa-32-32.ico
           url: https://bailian.console.aliyun.com/
           description: ""
+        - title: 百灵开发者中心
+          logo: https://favicon.im/chat.ant-ling.com?larger=true
+          url: https://chat.ant-ling.com/platform/account
+          description: 蚂蚁集团百灵大模型开发者平台，Ling 系列 API 接入
         - title: MiniMax 开放平台
           logo: https://filecdn.minimax.chat/public/25289820-59cd-4365-9829-a3f32b365451.ico
           url: https://platform.minimaxi.com/login

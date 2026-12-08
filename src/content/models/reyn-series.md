@@ -36,7 +36,7 @@ tags: ["frisson-labs", "game-playing", "language-steering", "melee", "reinforcem
 
 ## Overview
 
-Reyn 是 Frisson Labs 的**语言操控 Super Smash Bros. Melee 智能体家族**：用自然语言指令操控打法、移动与战斗。源自其上一代 Melee 模型 Faynt（约 84 万人类回放训练 + RL 精修），Reyn 在其上加装语言操控栈。推理时权重完全固定，不做在线学习。
+Reyn 是 Frisson Labs 的**语言操控 Super Smash Bros. Melee 智能体家族**：用自然语言指令操控打法、移动与战斗。源自其上一代 Melee 模型 Faynt（约 84 万人类回放训练 + RL 精修，见 Faynt Series 条目），Reyn 在其上加装语言操控栈。推理时权重完全固定，不做在线学习。
 
 系列成员：
 

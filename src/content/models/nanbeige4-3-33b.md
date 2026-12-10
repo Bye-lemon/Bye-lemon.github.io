@@ -27,7 +27,7 @@ collection_models: []
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: "Nanbeige4.3 系列旗舰教师模型：~30B 档开源 agentic SOTA，主打复杂编码与专业协作；Terminal-Bench 2.1 80.9 大幅领先 Qwen3.8-27B（73.0）；为后续 4.3-3B 蒸馏铺路。Apache-2.0。"
+note: "Nanbeige4.3 系列旗舰教师模型：~30B 档开源 agentic SOTA，主打复杂编码与专业协作；Terminal-Bench 2.1 80.9 大幅领先 Qwen3.8-27B（73.0）；其学生模型 Nanbeige4.3-3B 已发布（OPD 蒸馏），41 项基准全超 ≤4B 对手。Apache-2.0。"
 tags: ["nanbeige", "agentic", "coding", "teacher-model", "distillation"]
 ---
 
@@ -56,8 +56,9 @@ Nanbeige4.3-33B 是 Nanbeige4.3 系列的旗舰**教师模型**：~30B 参数档
 
 - 33B dense 级部署成本高于 MoE 同档。
 - 官方基准均为自评口径（同管线），缺第三方复现。
-- 4.3-3B 蒸馏版未随本模型同步发布。
+- 学生模型 4.3-3B（OPD 蒸馏）已发布，见长程能力跨规模迁移效果。
 
 ## Links
 
 - Hugging Face：https://huggingface.co/Nanbeige/Nanbeige4.3-33B
+- 学生模型：Nanbeige4.3-3B（见本站条目）

@@ -68,3 +68,4 @@ shimmer 是 MinishLab（model2vec 团队）2026 年 12 月发布的稀疏检索�
 
 - Hugging Face：https://huggingface.co/minishlab/shimmer
 - model2vec：https://github.com/MinishLab/model2vec
+- 多语言版：shimmer-multilingual（blink-multilingual-64M 基座，250K 词表）

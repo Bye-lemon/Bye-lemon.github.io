@@ -230,6 +230,10 @@
           logo: https://hfviewer.com/assets/hfviewer-favicon.svg
           url: https://hfviewer.com/
           description: 粘贴 Hugging Face 模型链接，交互式查看模型结构图。
+        - title: Pirate Face
+          logo: https://pirateface.co/icon-en.png
+          url: https://pirateface.co/
+          description: 开放模型的 P2P 分发与校验基础设施：HF 模型磁链兜底下载、SHA-256 校验、CLI 即插即用。
     - term: LLM Leaderboard
       links:
         - title: LLM Stat

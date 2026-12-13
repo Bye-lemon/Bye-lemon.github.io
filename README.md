@@ -4,7 +4,10 @@
 
 个人站点：自动驾驶、嵌入式、AI 与系统工具的开发笔记，另有一个持续维护的模型库和导航页。
 
-线上地址：<https://bye-lemon.github.io>
+线上地址：<https://blog.liyp.dev>
+
+> `bye-lemon.github.io` 是 2026 年以前 Hexo 时代的旧站（GitHub Pages，`master` 分支），
+> 已不再维护，请以 `blog.liyp.dev` 为准。
 
 ## 技术栈
 

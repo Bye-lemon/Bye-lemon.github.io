@@ -29,7 +29,8 @@
     "tabulator-tables": "^6.7.1"
   },
   "overrides": {
-    "katex": "$katex"
+    "katex": "$katex",
+    "css-what": "^8.1.0"
   },
   "allowScripts": {
     "esbuild@0.27.7": true,

@@ -41,7 +41,7 @@ const host = (url?: string) => { try { return new URL(url).host.replace(/^www\./
     .rail a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
     .rail a.active { color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
     .rail .sub { padding-left: 12px; }
-    .rail .n { font-family: var(--serif-italic); font-style: italic; color: var(--muted); font-size: 12px; }
+    .rail .n { color: var(--muted); font-size: 12px; font-variant-numeric: lining-nums tabular-nums; }
     .rail h2 .n { margin-left: .5em; }
     .rail::-webkit-scrollbar { width: 6px; }
     .rail::-webkit-scrollbar-thumb { background: rgba(17, 17, 17, .16); border-radius: 3px; }
@@ -51,6 +51,16 @@ const host = (url?: string) => { try { return new URL(url).host.replace(/^www\./
     .desk-bar { position: sticky; top: 0; z-index: 5; background: var(--paper); padding: 12px 0 10px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 30px; }
     .desk-bar input { flex: 1 1 200px; min-width: 0; font-family: var(--serif); font-size: 15px; padding: 10px 12px; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 2px; }
     .desk-bar input::placeholder { color: var(--faint); }
+    .desk-bar input::-webkit-search-cancel-button {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 13px;
+      height: 13px;
+      background-color: var(--faint);
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 3l10 10M13 3L3 13' stroke='%23000' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+      cursor: pointer;
+    }
+    .desk-bar input::-webkit-search-cancel-button:hover { background-color: var(--ink); }
     .desk-bar input:focus { outline: 0; border-color: var(--ink); }
     .desk-bar select { font: inherit; font-family: var(--serif); font-size: 14px; padding: 8px 10px; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 2px; }
     .desk-enter { font-family: var(--sans); font-size: 12.5px; color: var(--faint); white-space: nowrap; }
@@ -60,7 +70,7 @@ const host = (url?: string) => { try { return new URL(url).host.replace(/^www\./
     /* 分区与站点目录 */
     .sec { margin: 0 0 2.8em; scroll-margin-top: 76px; }
     .sec h2 { font-family: var(--serif-italic); font-style: italic; font-weight: 400; font-size: 1.35rem; margin: 0 0 .75em; display: flex; align-items: baseline; gap: .65em; font-synthesis: none; }
-    .sec h2 .n { font-family: var(--serif-italic); font-style: italic; font-size: 13px; color: var(--faint); letter-spacing: .02em; }
+    .sec h2 .n { font-size: 13px; color: var(--faint); letter-spacing: .02em; font-variant-numeric: lining-nums tabular-nums; }
     .sites { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); column-gap: 2.4em; }
     .site { display: block; padding: .55em 0; border-bottom: 1px solid var(--line); text-decoration: none; }
     .site .t { display: flex; align-items: center; gap: .5em; font-family: var(--serif); font-size: 1rem; line-height: 1.4; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }

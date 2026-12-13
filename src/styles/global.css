@@ -33,7 +33,7 @@ body.wide { --content: 50rem; }
 @media (min-width: 1280px) { body.wide { --content: 56rem; } }
 
 * { box-sizing: border-box; }
-html { background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+html { background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; scrollbar-color: rgba(17, 17, 17, .2) var(--paper); scrollbar-width: thin; }
 body { margin: 0; font-family: var(--serif); font-size: 19px; line-height: 1.82; }
 a { color: inherit; text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .18em; text-decoration-color: rgba(17, 17, 17, .42); }
 a:hover { text-decoration-thickness: .1em; text-decoration-color: currentColor; }
@@ -330,4 +330,3 @@ code { font-family: var(--mono); font-size: .88em; }
 .sr-desc { margin: 4px 0 0; font-family: var(--sans); font-size: .84rem; color: var(--muted); line-height: 1.65; }
 html.search-open, html.search-open body { overflow: hidden; }
 @media (max-width: 640px) { .search-modal { padding-top: 6vh; } .search-dialog { max-height: 84vh; } }
-

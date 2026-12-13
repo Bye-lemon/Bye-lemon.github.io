@@ -33,39 +33,46 @@ const host = (url?: string) => { try { return new URL(url).host.replace(/^www\./
     @media (min-width: 1100px) { .desk { grid-template-columns: minmax(0, 1fr) var(--note); gap: var(--note-gap); max-width: calc(var(--content) + var(--note) + var(--note-gap)); width: 100%; } }
 
     /* 右侧分类索引 */
-    .rail { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; font-family: var(--sans); font-size: .8rem; scrollbar-width: thin; overscroll-behavior: contain; }
-    .rail h2 { font-family: var(--sans); font-style: normal; font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); margin: 0 0 .7em; }
-    .rail .grp { margin-bottom: 1.5em; }
-    .rail a { display: flex; justify-content: space-between; gap: 10px; padding: .22em 0; color: var(--muted); text-decoration: none; line-height: 1.5; }
+    .rail { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; font-family: var(--serif); font-size: 13px; line-height: 1.6; scrollbar-width: thin; overscroll-behavior: contain; }
+    .rail h2 { font-family: var(--serif); font-style: normal; font-size: 12px; font-weight: 400; letter-spacing: .12em; color: var(--faint); margin: 0 0 .6em; }
+    .rail .grp { margin-bottom: 1.4em; }
+    .rail .grp + .grp { border-top: 1px solid var(--line); padding-top: 1.1em; }
+    .rail a { display: flex; justify-content: space-between; gap: 10px; padding: .2em 0; color: var(--muted); text-decoration: none; line-height: 1.55; }
     .rail a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
     .rail a.active { color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
-    .rail .sub { padding-left: .9em; font-size: .95em; }
-    .rail .n { color: var(--faint); font-variant-numeric: tabular-nums; font-size: .95em; }
+    .rail .sub { padding-left: 12px; }
+    .rail .n { font-family: var(--serif-italic); font-style: italic; color: var(--muted); font-size: 12px; }
+    .rail h2 .n { margin-left: .5em; }
+    .rail::-webkit-scrollbar { width: 6px; }
+    .rail::-webkit-scrollbar-thumb { background: rgba(17, 17, 17, .16); border-radius: 3px; }
+    .rail::-webkit-scrollbar-track { background: transparent; }
 
     /* 顶部筛选条 */
     .desk-bar { position: sticky; top: 0; z-index: 5; background: var(--paper); padding: 12px 0 10px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 30px; }
-    .desk-bar input { flex: 1 1 200px; min-width: 0; font-family: var(--sans); font-size: .92rem; padding: 9px 12px; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 2px; }
+    .desk-bar input { flex: 1 1 200px; min-width: 0; font-family: var(--serif); font-size: 15px; padding: 10px 12px; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 2px; }
     .desk-bar input::placeholder { color: var(--faint); }
     .desk-bar input:focus { outline: 0; border-color: var(--ink); }
-    .desk-bar select { font: inherit; font-family: var(--sans); font-size: .86rem; padding: 8px 10px; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 2px; }
-    .desk-enter { font-family: var(--sans); font-size: .76rem; color: var(--faint); white-space: nowrap; }
+    .desk-bar select { font: inherit; font-family: var(--serif); font-size: 14px; padding: 8px 10px; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 2px; }
+    .desk-enter { font-family: var(--sans); font-size: 12.5px; color: var(--faint); white-space: nowrap; }
     .desk-bar kbd { font-family: var(--mono); font-size: .72rem; color: var(--muted); border: 1px solid var(--line); border-radius: 2px; padding: 2px 5px; }
-    .desk-count { font-family: var(--sans); font-size: .8rem; color: var(--muted); white-space: nowrap; margin-left: auto; font-variant-numeric: tabular-nums; }
+    .desk-count { font-family: var(--serif); font-size: 13px; color: var(--muted); white-space: nowrap; margin-left: auto; font-variant-numeric: tabular-nums; }
 
     /* 分区与站点目录 */
     .sec { margin: 0 0 2.8em; scroll-margin-top: 76px; }
     .sec h2 { font-family: var(--serif-italic); font-style: italic; font-weight: 400; font-size: 1.35rem; margin: 0 0 .75em; display: flex; align-items: baseline; gap: .65em; font-synthesis: none; }
-    .sec h2 .n { font-family: var(--sans); font-style: normal; font-size: .72rem; color: var(--faint); letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+    .sec h2 .n { font-family: var(--serif-italic); font-style: italic; font-size: 13px; color: var(--faint); letter-spacing: .02em; }
     .sites { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); column-gap: 2.4em; }
     .site { display: block; padding: .55em 0; border-bottom: 1px solid var(--line); text-decoration: none; }
     .site .t { display: flex; align-items: center; gap: .5em; font-family: var(--serif); font-size: 1rem; line-height: 1.4; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
     .site .t img { width: 15px; height: 15px; object-fit: contain; flex: none; opacity: .92; }
-    .site .m { display: block; margin-top: .12em; font-family: var(--sans); font-size: .76em; line-height: 1.55; color: var(--faint); min-width: 0; }
+    .site .m { display: block; margin-top: .1em; font-family: var(--serif); font-size: 12.5px; line-height: 1.55; color: var(--faint); min-width: 0; }
     .site .u { display: block; white-space: nowrap; }
     .site .d { display: block; color: var(--muted); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .site:hover .t { text-decoration: underline; text-underline-offset: .18em; }
     .site:hover .u { color: var(--muted); }
-    .empty { display: none; font-family: var(--sans); color: var(--muted); padding: 2em 0; }
+    .empty { display: none; padding: 2.6em 0 3em; }
+    .empty-title { margin: 0 0 .5em; font-family: var(--serif-italic); font-style: italic; font-synthesis: none; font-size: 17px; color: var(--muted); }
+    .empty-hint { margin: 0; font-family: var(--serif); font-size: 14px; color: var(--faint); }
 
     @media (max-width: 1099px) {
       .desk { gap: 1em; }
@@ -117,13 +124,16 @@ const host = (url?: string) => { try { return new URL(url).host.replace(/^www\./
           </ul>
         </section>
       ))}
-      <p class="empty" id="desk-empty">没有匹配的站点。</p>
+      <div class="empty" id="desk-empty">
+        <p class="empty-title">没有匹配的站点。</p>
+        <p class="empty-hint">换个关键词试试，或者直接回车用搜索引擎找网页。</p>
+      </div>
     </div>
     <aside class="rail" aria-label="分类">
       {byTaxonomy.map((g) => (
         <div class="grp">
-          <h2>{g.taxonomy}</h2>
-          {g.own > 0 && <a href={`#${g.taxonomy}`} data-target={g.taxonomy}>{g.taxonomy}<span class="n">{g.own}</span></a>}
+          <h2>{g.taxonomy}<span class="n">{g.count}</span></h2>
+          {g.own > 0 && g.subs.length > 0 && <a class="sub" href={`#${g.taxonomy}`} data-target={g.taxonomy}>全部<span class="n">{g.own}</span></a>}
           {g.subs.map((s: any) => (
             <a class="sub" href={`#${g.taxonomy}-${s.term}`} data-target={`${g.taxonomy}-${s.term}`}>{s.term}<span class="n">{s.count}</span></a>
           ))}
@@ -139,7 +149,6 @@ const host = (url?: string) => { try { return new URL(url).host.replace(/^www\./
     const empty = document.getElementById('desk-empty');
     const sites = [...document.querySelectorAll('.sec .site')];
     const sections = [...document.querySelectorAll('.sec')];
-    const railLinks = [...document.querySelectorAll('.rail a[data-target]')];
 
     function apply() {
       const q = input.value.trim().toLowerCase();
@@ -158,10 +167,6 @@ const host = (url?: string) => { try { return new URL(url).host.replace(/^www\./
       shownEl.textContent = String(shown);
       totalEl.textContent = String(sites.length);
       empty.style.display = shown ? 'none' : 'block';
-      railLinks.forEach((a) => {
-        const sec = document.getElementById(a.dataset.target);
-        a.style.display = sec && sec.style.display === 'none' ? 'none' : '';
-      });
     }
 
     const ENGINES = {

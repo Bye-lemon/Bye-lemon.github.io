@@ -18,14 +18,14 @@ family: "LLM-jp-Moshi"
 base: "kyutai/moshiko-pytorch-bf16"
 license: "Apache-2.0"
 author: "LLM-JP"
-updated: "2026-12-01"
+updated: "2026-12-22"
 published: "2026-11"
 paper: "https://arxiv.org/abs/2410.00037"
 link: "https://huggingface.co/llm-jp/llm-jp-moshi-v1.1-base"
 hf_id: "llm-jp/llm-jp-moshi-v1.1-base"
-downloads: 61
-likes: 7
-hf_last_modified: "2026-11-23T05:25:54.000Z"
+downloads: 183
+likes: 8
+hf_last_modified: "2026-12-18T08:27:51.000Z"
 note: "日语 full-duplex 语音对话模型：与 v1 同源的 J-CHAT 检查点出发，混合 LLM-jp 合成对话语料与 LLM-jp-Zoom1 实对话数据追加训练 2 epoch。"
 tags: ["llm-jp", "moshi", "full-duplex", "speech-dialogue", "japanese"]
 ---
@@ -38,7 +38,7 @@ LLM-jp-Moshi-v1.1-base 是 LLM-JP 的日语 **full-duplex 语音对话模型**�
 
 - **Full-duplex**：边说边听边规划，日语全双工对话；可用 Kyutai 官方 moshi PyTorch 实现直接起服务（`pip install 'moshi<=0.2.2'`，`python -m moshi.server`）。
 - **混合数据训练**：合成对话语料 + 真实对话（Zoom1 train split）混合，是比 v1 的关键变化；test split 不参训、只用于评测。
-- **比较 checkpoint**：同一起点另有仅合成数据微调的 llm-jp-moshi-v1.1-base-synthetic-ft 作对照——项目内评估两者接近，但日语全双工对话基准上对照模型较少在对方说话中抢话，故正式发布采用混合数据版。
+- **对照检查点已撤回**：同一起点曾发布仅合成数据微调的 `llm-jp-moshi-v1.1-base-synthetic-ft` 作对照（项目内评估两者接近，但日语全双工对话基准上对照模型较少抢话）；该合成专用检查点已被官方撤回，模型卡 2026-12-18 更新移除了相关引用。
 - **教師对齐**：说话人级 ASR + CTC 对齐（`turnaligned_v1`）。
 - 训练获 ABCI 3.0「开发加速利用」支援；感谢 Kyutai Labs 与 J-CHAT 数据集作者。
 

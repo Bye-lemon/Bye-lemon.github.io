@@ -28,6 +28,6 @@ collection_models: ["perplexity-ai/pplx-embed-v2-late-9b", "perplexity-ai/pplx-e
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Perplexity 第二代文本向量：late-9b/late-0.6b（late-interaction）与 context-9b/context-0.6b（长上下文）四款，主打高准确度检索。"
 tags: []
 ---

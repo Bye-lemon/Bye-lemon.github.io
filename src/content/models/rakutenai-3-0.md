@@ -26,6 +26,6 @@ hf_id: "Rakuten/RakutenAI-3.0"
 downloads: 370
 likes: 78
 hf_last_modified: "2026-11-04T19:28:13.000Z"
-note: ""
+note: "乐天 RakutenAI-3.0：约 700B MoE 日语优化旗舰，DeepSeek-V3-0324 基座 + 乐天日英双语数据，日语文化理解强。Apache-2.0。"
 tags: []
 ---

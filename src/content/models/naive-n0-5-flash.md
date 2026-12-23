@@ -26,6 +26,6 @@ hf_id: "NaiveAI/Naive-N0.5-Flash"
 downloads: 15677
 likes: 408
 hf_last_modified: "2026-09-27T15:16:00.000Z"
-note: ""
+note: "Naive AI N0.5-Flash：309B/15.5B active MoE，原生 1M 上下文（SWA+DSA 无全注意力层），AI 研发与编程向，NaiveRT 推理 2000 tok/s。MIT。"
 tags: []
 ---

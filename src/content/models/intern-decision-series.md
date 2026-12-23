@@ -28,6 +28,6 @@ collection_models: ["internlm/Intern-Decision-0.8B", "internlm/Intern-Decision-2
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "上海 AI Lab Intern-Decision 决策模型：0.8B/2B/4B 多档（论文 2610.22131）。MIT。"
 tags: []
 ---

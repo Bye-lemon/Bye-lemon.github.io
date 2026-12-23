@@ -26,6 +26,6 @@ hf_id: "vidore/colqwen-omni-v0.1"
 downloads: 273
 likes: 95
 hf_last_modified: "2026-08-20T16:00:01.000Z"
-note: ""
+note: "vidore omnimodal 文档检索：Qwen2.5-Omni-3B 扩展 ColBERT 式多向量表示，动态分辨率图像输入，12.7 万 query-page 对图像-文本匹配训练，音频检索为零样本附带能力。MIT。"
 tags: []
 ---

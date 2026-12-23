@@ -28,6 +28,6 @@ collection_models: ["allenai/Olmo-3-1125-32B", "allenai/Olmo-3-32B-Think", "alle
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "AI2 OLMo 3：全开放 32B（Think/Instruct）与 7B 系列，完整训练产物开源。Apache-2.0。"
 tags: []
 ---

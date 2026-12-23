@@ -28,6 +28,6 @@ collection_models: ["hotchpotch/japanese-reranker-tiny-v2", "hotchpotch/japanese
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "hotchpotch 日语重排系列：tiny/xsmall/small/base 四档 v2 精排器，含 bge-reranker-v2-m3 日语微调版与 cross-encoder 各尺寸，日语检索精排首选。"
 tags: []
 ---

@@ -26,6 +26,6 @@ hf_id: "openbmb/VoxCPM2"
 downloads: 977733
 likes: 1793
 hf_last_modified: "2026-11-09T08:14:29.000Z"
-note: ""
+note: "OpenBMB VoxCPM2：2B 无 tokenizer 扩散自回归 TTS，30 语言 48kHz 输出，200 万小时多语训练，零样本克隆。"
 tags: []
 ---

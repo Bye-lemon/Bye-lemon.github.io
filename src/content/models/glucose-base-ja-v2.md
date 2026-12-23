@@ -26,6 +26,6 @@ hf_id: "pkshatech/GLuCoSE-base-ja-v2"
 downloads: 5943
 likes: 24
 hf_last_modified: "2024-09-27T05:49:40.000Z"
-note: ""
+note: "PKSHA 日语向量模型（GLuCoSE 第二代）：sentence-transformers 格式，面向日语语义检索与相似度计算。"
 tags: []
 ---

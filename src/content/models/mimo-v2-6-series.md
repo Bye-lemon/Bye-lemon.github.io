@@ -28,6 +28,6 @@ collection_models: ["XiaomiMiMo/MiMo-V2.6-Pro-RL", "XiaomiMiMo/MiMo-V2.6-Flash-R
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "小米 MiMo-V2.6 系列：Pro-RL、Flash-RL、Distill-Qwen-9B、MOPD 变体，开源强化学习版。"
 tags: []
 ---

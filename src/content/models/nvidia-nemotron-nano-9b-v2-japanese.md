@@ -26,6 +26,6 @@ hf_id: "nvidia/NVIDIA-Nemotron-Nano-9B-v2-Japanese"
 downloads: 3185
 likes: 146
 hf_last_modified: "2026-04-21T05:39:44.000Z"
-note: ""
+note: "英伟达 Nemotron Nano 9B v2 日语版：Nemotron-Personas-Japan + 日语专用数据训练，端侧日语对话。NVIDIA Open Model License。"
 tags: []
 ---

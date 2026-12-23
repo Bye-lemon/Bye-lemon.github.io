@@ -26,6 +26,6 @@ hf_id: "opendatalab/MinerU-Diffusion-V1-0320-2.5B"
 downloads: 221
 likes: 30
 hf_last_modified: "2026-03-25T05:13:57.000Z"
-note: ""
+note: "OpenDataLab MinerU 扩散版文档解析：2.5B 参数图像转文本模型，OCR/文档理解 VLM 路线。MIT。"
 tags: []
 ---

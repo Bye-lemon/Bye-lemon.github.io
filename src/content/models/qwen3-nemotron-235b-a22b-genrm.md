@@ -26,6 +26,6 @@ hf_id: "nvidia/Qwen3-Nemotron-235B-A22B-GenRM"
 downloads: 2080
 likes: 34
 hf_last_modified: "2025-12-15T14:30:40.000Z"
-note: ""
+note: "英伟达基于 Qwen3-235B-A22B-Thinking 微调的生成式奖励模型，用于 Nemotron-3-Nano-30B-A3B 的 RLHF 训练。Apache-2.0。"
 tags: []
 ---

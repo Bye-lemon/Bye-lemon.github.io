@@ -28,6 +28,6 @@ collection_models: ["yanolja/YanoljaNEXT-Rosetta-4B-2511", "yanolja/YanoljaNEXT-
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "YanoljaNEXT Rosetta 2511：结构化数据（JSON/YAML/XML）翻译模型，4B 与 27B 档。自定义许可。"
 tags: []
 ---

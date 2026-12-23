@@ -26,6 +26,6 @@ hf_id: "opendatalab/MinerU2.5-Pro-2604-1.2B"
 downloads: 30257
 likes: 184
 hf_last_modified: "2026-04-14T08:38:33.000Z"
-note: ""
+note: "MinerU2.5-Pro：1.2B 参数仅靠数据工程做到 OmniDocBench v1.6 总分 95.69 SOTA，超越专用 OCR 与前沿大 VLM；表格五榜第一、公式 CDM 97.29、文本编辑距离 0.036。Apache-2.0。"
 tags: []
 ---

@@ -28,6 +28,6 @@ collection_models: ["Qwen/Qwen3Guard-Gen-8B", "Qwen/Qwen3Guard-Gen-4B", "Qwen/Qw
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "通义千问 Qwen3Guard 安全系列：Gen-0.6B/4B/8B 与 Stream-0.6B/4B/8B，生成式与流式安全分类器。Apache-2.0。"
 tags: []
 ---

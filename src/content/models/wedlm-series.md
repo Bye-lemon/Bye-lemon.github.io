@@ -28,6 +28,6 @@ collection_models: ["tencent/WeDLM-7B-Base", "tencent/WeDLM-7B-Instruct", "tence
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "腾讯 WeDLM 决策语言模型：7B/8B 的 Base/Instruct。Tencent Hy 许可。"
 tags: []
 ---

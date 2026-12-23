@@ -28,6 +28,6 @@ collection_models: ["jhu-clsp/mmBERT-base", "jhu-clsp/mmBERT-small", "jhu-clsp/m
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "JHU mmBERT 现代多语 encoder：3T tokens、1800+ 语言预训练，SOTA 基准分与超低资源表现（论文 2509.06888）。"
 tags: []
 ---

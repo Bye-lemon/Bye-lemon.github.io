@@ -28,6 +28,6 @@ collection_models: ["sbintuitions/sarashina2.2-3b-instruct-v0.1", "sbintuitions/
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "SB Intuitions 更纱 Sarashina2.2：0.5B/1B/3B 日语 LLM，base 与 instruct 版。自定义许可。"
 tags: []
 ---

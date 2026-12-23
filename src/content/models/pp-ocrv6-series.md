@@ -28,6 +28,6 @@ collection_models: ["PaddlePaddle/PP-OCRv6_medium_det_safetensors", "PaddlePaddl
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "PaddleOCR v6 系列：1.5M 到 34.5M 参数的检测/识别小模型组合，官方称 OCR 任务超十亿级 VLM，端侧到服务器全覆盖。"
 tags: []
 ---

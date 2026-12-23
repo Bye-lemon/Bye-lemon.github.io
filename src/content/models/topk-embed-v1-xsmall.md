@@ -26,7 +26,7 @@ hf_id: "topk-io/topk-embed-v1-xsmall"
 downloads: 371
 likes: 16
 hf_last_modified: "2026-10-02T14:17:21.000Z"
-note: "Multi-Vector Search"
+note: "TopK 0.8B 多模态 late-interaction 检索器：与 small 同架构的轻量版，文本检索扫描页、报告、幻灯片等图像。Apache-2.0。"
 tags: []
 ---
 Multi-Vector Search

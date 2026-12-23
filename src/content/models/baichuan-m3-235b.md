@@ -26,6 +26,6 @@ hf_id: "baichuan-inc/Baichuan-M3-235B"
 downloads: 2442
 likes: 105
 hf_last_modified: "2026-02-09T03:44:24.000Z"
-note: ""
+note: "百川 M3：235B/16B active MoE，自适应规划多步推理，多语 262K 上下文，行研、营销等生产力场景，角色扮演写作细腻。百川定制许可。"
 tags: []
 ---

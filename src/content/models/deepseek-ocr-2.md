@@ -26,6 +26,6 @@ hf_id: "deepseek-ai/DeepSeek-OCR-2"
 downloads: 265018
 likes: 1156
 hf_last_modified: "2026-02-03T00:33:19.000Z"
-note: ""
+note: "DeepSeek OCR 二代「Visual Causal Flow」：探索更类人视觉编码的 OCR 模型，面向文档级文本提取，支持 transformers 推理。Apache-2.0。"
 tags: []
 ---

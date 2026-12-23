@@ -28,6 +28,6 @@ collection_models: ["OpenGVLab/InternVL3_5-241B-A28B", "OpenGVLab/InternVL3_5-38
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "上海 AI Lab InternVL3.5 系列：38B、241B-A28B、30B-A3B、14B、8B、4B 及 GPT-OSS-20B 混合预览版，覆盖预训练/SFT/MPO/Cascade RL 各阶段。MIT。"
 tags: []
 ---

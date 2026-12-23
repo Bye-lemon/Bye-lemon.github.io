@@ -26,6 +26,6 @@ hf_id: "ByteDance/MegaTTS3"
 downloads: 2282
 likes: 421
 hf_last_modified: "2025-04-04T06:55:47.000Z"
-note: ""
+note: "字节 MegaTTS 3：稀疏对齐增强的潜扩散 Transformer 零样本语音合成，论文 2502.18924。Apache-2.0。"
 tags: []
 ---

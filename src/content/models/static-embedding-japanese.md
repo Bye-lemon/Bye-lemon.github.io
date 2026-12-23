@@ -26,7 +26,7 @@ hf_id: "hotchpotch/static-embedding-japanese"
 downloads: 0
 likes: 42
 hf_last_modified: "2025-02-07T08:34:07.000Z"
-note: "轻量、高速"
+note: "hotchpotch 日语 StaticEmbedding：非 Transformer 静态词向量，CPU 上比 multilingual-e5-small 快 126 倍、达其约 85% 性能，JMTEB 检索分反超，适合低成本大规模向量化。"
 tags: []
 ---
 轻量、高速

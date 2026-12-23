@@ -28,6 +28,6 @@ collection_models: ["black-forest-labs/FLUX.2-dev", "black-forest-labs/FLUX.2-kl
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Black Forest Labs FLUX.2 第二代：dev 版 + Klein 4B/9B 小模型系列（含 KV 量化与 base 变体）。"
 tags: []
 ---

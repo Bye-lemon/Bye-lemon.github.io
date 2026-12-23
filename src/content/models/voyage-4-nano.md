@@ -26,6 +26,6 @@ hf_id: "voyageai/voyage-4-nano"
 downloads: 118355
 likes: 153
 hf_last_modified: "2026-10-22T18:59:41.000Z"
-note: ""
+note: "Voyage AI 4 系列最小成员：180M+160M 参数，32K 上下文，多语，Apache-2.0 开放权重，适合低成本高并发语义检索。"
 tags: []
 ---

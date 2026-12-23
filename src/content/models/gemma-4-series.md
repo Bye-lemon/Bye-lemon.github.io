@@ -28,6 +28,6 @@ collection_models: ["google/gemma-4-31B-it", "google/gemma-4-31B", "google/gemma
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Google Gemma 4 系列：迄今最强 Gemma——E2B/E4B（edge MoE）、26B-A4B、31B dense，多模态原生，长上下文。Gemma 许可。"
 tags: []
 ---

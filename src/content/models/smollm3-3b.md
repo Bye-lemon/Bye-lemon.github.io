@@ -28,6 +28,6 @@ collection_models: ["HuggingFaceTB/SmolLM3-3B", "HuggingFaceTB/SmolLM3-3B-Base",
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "HuggingFace SmolLM3 3B：多语长上下文推理小模型（11T tokens 训练），Base + GGUF/ONNX 社区量化。Apache-2.0。"
 tags: []
 ---

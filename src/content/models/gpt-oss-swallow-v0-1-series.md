@@ -28,6 +28,6 @@ collection_models: ["tokyotech-llm/GPT-OSS-Swallow-20B-RL-v0.1", "tokyotech-llm/
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "东京理工大 GPT-OSS-Swallow：gpt-oss-120b/20b 日语持续预训练 + SFT/RL 版，面向日语推理。"
 tags: []
 ---

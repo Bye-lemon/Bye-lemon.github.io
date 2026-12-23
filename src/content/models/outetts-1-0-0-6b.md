@@ -26,6 +26,6 @@ hf_id: "OuteAI/OuteTTS-1.0-0.6B"
 downloads: 722
 likes: 95
 hf_last_modified: "2025-05-18T17:27:05.000Z"
-note: ""
+note: "OuteAI OuteTTS 1.0：0.6B 纯语言建模零样本 TTS（token 即音频），无需专用编解码器，提供 FP8/GGUF 量化版。Apache-2.0。"
 tags: []
 ---

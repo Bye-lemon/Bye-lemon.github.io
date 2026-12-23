@@ -26,6 +26,6 @@ hf_id: "llm-jp/llm-jp-4-vl-9b-beta"
 downloads: 314
 likes: 16
 hf_last_modified: "2026-05-12T01:09:04.000Z"
-note: ""
+note: "LLM-jp 4 VL 9B beta：日语多模态（视觉-语言），2026-10-13 上线，未满 18TB token 预训练。CC-BY-SA-4.0。"
 tags: []
 ---

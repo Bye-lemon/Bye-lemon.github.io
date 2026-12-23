@@ -26,6 +26,6 @@ hf_id: "google/timesfm-2.5-200m-pytorch"
 downloads: 1611563
 likes: 282
 hf_last_modified: "2025-10-02T17:21:38.000Z"
-note: ""
+note: "Google TimesFM 2.5 200M：时序预测基础模型，QKV 融合加速版。Apache-2.0。"
 tags: []
 ---

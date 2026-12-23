@@ -26,6 +26,6 @@ hf_id: "fastino/gliner2.5-multi-v1"
 downloads: 89861
 likes: 301
 hf_last_modified: "2026-11-05T18:29:04.000Z"
-note: ""
+note: "Fastino GLiNER 2.5 multi：多语 NER/信息抽取基座（决定版），NER 榜单 SOTA，支持任意实体类型零样本抽取。Apache-2.0。"
 tags: []
 ---

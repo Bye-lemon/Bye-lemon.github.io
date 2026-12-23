@@ -28,6 +28,6 @@ collection_models: ["lightonai/LightOnOCR-3-0.8B", "lightonai/LightOnOCR-3-1B", 
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "LightOn OCR-3 系列：0.8B/1B/4B 三档，OCR 与版式提取合一的高性能文档模型。"
 tags: []
 ---

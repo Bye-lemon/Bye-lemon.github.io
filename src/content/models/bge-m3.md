@@ -26,6 +26,6 @@ hf_id: "BAAI/bge-m3"
 downloads: 30561030
 likes: 4006
 hf_last_modified: "2024-07-03T14:50:10.000Z"
-note: ""
+note: "智源 BGE 多面手：单模型同时支持稠密/多向量/稀疏三种检索，100+ 语言，最长 8192 token，RAG 场景官方推荐「混合检索 + bge-reranker 重排」管线。MIT。"
 tags: []
 ---

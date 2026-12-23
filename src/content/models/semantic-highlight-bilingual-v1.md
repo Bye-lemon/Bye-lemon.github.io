@@ -26,6 +26,6 @@ hf_id: "zilliz/semantic-highlight-bilingual-v1"
 downloads: 404
 likes: 100
 hf_last_modified: "2026-01-15T06:32:52.000Z"
-note: ""
+note: "Zilliz 双语语义高亮模型：基于 bge-reranker-v2-m3 微调，为中英 RAG 上下文做相关性高亮与剪枝（context pruning / context engineering 场景）。MIT。"
 tags: []
 ---

@@ -26,6 +26,6 @@ hf_id: "sbintuitions/sarashina2.2-ocr"
 downloads: 1027
 likes: 34
 hf_last_modified: "2026-03-31T05:28:19.000Z"
-note: ""
+note: "SB Intuitions 日语端到端 OCR：3B（SigLIP2 视觉 + Sarashina2.2-3B 语言），输出结构化 Markdown，复杂公式表格均可解析，日英文档场景。MIT。"
 tags: []
 ---

@@ -28,6 +28,6 @@ collection_models: ["openai/gpt-oss-safeguard-20b", "openai/gpt-oss-safeguard-12
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "OpenAI gpt-oss-safeguard：gpt-oss 120b/20b 微调的安全推理模型，LLM 安全护栏用。"
 tags: []
 ---

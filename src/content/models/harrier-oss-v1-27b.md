@@ -26,6 +26,6 @@ hf_id: "microsoft/harrier-oss-v1-27b"
 downloads: 6936
 likes: 173
 hf_last_modified: "2026-03-30T08:05:42.000Z"
-note: ""
+note: "微软 27B 多语稠密检索模型：MTEB 体系训练，100+ 语言覆盖，sentence-transformers 直接加载。"
 tags: []
 ---

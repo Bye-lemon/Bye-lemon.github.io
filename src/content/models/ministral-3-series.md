@@ -28,6 +28,6 @@ collection_models: ["mistralai/Ministral-3-14B-Instruct-2512", "mistralai/Minist
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Mistral Ministral 3 边缘系列：3B/8B/14B，Instruct 与 Reasoning 双版本，均带视觉能力。Mistral Modified MIT。"
 tags: []
 ---

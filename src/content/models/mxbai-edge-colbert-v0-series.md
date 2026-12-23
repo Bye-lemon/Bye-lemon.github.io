@@ -28,6 +28,6 @@ collection_models: ["mixedbread-ai/mxbai-edge-colbert-v0-17m", "mixedbread-ai/mx
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "mixedbread 端侧 ColBERT 多向量检索：17M/32M 小参数 late-interaction 模型，面向边缘设备的高效文档检索（配论文 2510.14880、2510.12327）。"
 tags: []
 ---

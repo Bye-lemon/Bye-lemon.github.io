@@ -26,6 +26,6 @@ hf_id: "karakuri-ai/karakuri-vl-2-8b-thinking-2603"
 downloads: 301
 likes: 5
 hf_last_modified: "2026-03-27T05:56:18.000Z"
-note: ""
+note: "KARAKURI 日语视觉语言模型：Qwen3-VL-8B-Thinking 微调，日英双语推理向。Apache-2.0。"
 tags: []
 ---

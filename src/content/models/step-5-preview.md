@@ -26,6 +26,6 @@ hf_id: "stepfun-ai/Step-5-Preview"
 downloads: 8976
 likes: 143
 hf_last_modified: "2026-10-15T01:28:10.000Z"
-note: ""
+note: "阶跃星辰 Step 5 预览版：旗舰 agentic 模型，600B/27B active，1M 上下文。自定义许可。"
 tags: []
 ---

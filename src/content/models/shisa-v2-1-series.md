@@ -28,6 +28,6 @@ collection_models: ["shisa-ai/shisa-v2.1-llama3.3-70b", "shisa-ai/shisa-v2.1-unp
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Shisa AI 日英双语系列：v2.1 覆盖 llama3.3-70b、unphi4-14b、qwen3-8b、llama3.2-3b、lfm2-1.2b（论文 2601.00223）。"
 tags: []
 ---

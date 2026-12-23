@@ -28,6 +28,6 @@ collection_models: ["LiquidAI/LFM2.5-24B-A2B", "LiquidAI/LFM2.5-2.6B", "LiquidAI
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "LiquidAI LFM2.5 系列：边缘优先混合架构——24B-A2B、8B-A1B、2.6B、1.2B Thinking/Instruct/JP、350M、230M，语言/音频/视觉多模态。"
 tags: []
 ---

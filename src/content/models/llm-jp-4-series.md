@@ -28,6 +28,6 @@ collection_models: ["llm-jp/llm-jp-4-33b-thinking", "llm-jp/llm-jp-4-33b-thinkin
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "LLM-jp 4 系列：日语 33B dense 与 32B-A3B MoE，base/thinking 双版本 + GGUF。CC-BY-SA-4.0。"
 tags: []
 ---

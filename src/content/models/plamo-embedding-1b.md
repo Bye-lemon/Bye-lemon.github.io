@@ -26,6 +26,6 @@ hf_id: "pfnet/plamo-embedding-1b"
 downloads: 485538
 likes: 49
 hf_last_modified: "2026-10-26T00:51:05.000Z"
-note: ""
+note: "Preferred Networks 日语向量模型：1B 参数，2025 年 4 月初 JMTEB 第一梯队、检索任务尤其突出，可商用。Apache-2.0。"
 tags: []
 ---

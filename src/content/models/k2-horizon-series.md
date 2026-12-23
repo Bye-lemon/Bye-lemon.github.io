@@ -28,6 +28,6 @@ collection_models: ["IFM/K2-Horizon-375B-A23B", "IFM/K2-Horizon-MoVA-36B-A4B", "
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "BAAI 阶跃星辰 K2 Horizon：375B-A23B 旗舰 + 36B-A4B MoVA、32B、7B 等全谱系模型与配套资源。MIT。"
 tags: []
 ---

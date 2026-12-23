@@ -28,6 +28,6 @@ collection_models: ["facebook/sam-audio-judge", "facebook/sam-audio-small", "fac
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Meta SAM-Audio 系列：音频版 Segment Anything（论文 2512.18099），small/base/large 及 -tv（文本-语音）变体，配 sam-audio-judge 评测器与 sam-audio-bench 基准。受限许可。"
 tags: []
 ---

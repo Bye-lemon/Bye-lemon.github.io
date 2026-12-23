@@ -28,6 +28,6 @@ collection_models: ["google/translategemma-27b-it", "google/translategemma-4b-it
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Google TranslateGemma 翻译系列：27B/12B/4B，多语互译专用。Gemma 许可。"
 tags: []
 ---

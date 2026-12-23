@@ -26,6 +26,6 @@ hf_id: "openbmb/MiniCPM-o-4_5"
 downloads: 168718
 likes: 1577
 hf_last_modified: "2026-11-09T08:13:19.000Z"
-note: ""
+note: "OpenBMB MiniCPM-o 4.5：9B 端到端全模态（SigLip2+Whisper-medium+CosyVoice2+Qwen3-8B），OpenCompass 8 榜均分 77.6 超 GPT-4o，支持全双工多模态直播流与手机本地实时 demo。Apache-2.0。"
 tags: []
 ---

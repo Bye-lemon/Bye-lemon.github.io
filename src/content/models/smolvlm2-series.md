@@ -28,6 +28,6 @@ collection_models: ["HuggingFaceTB/SmolVLM2-256M-Video-Instruct", "HuggingFaceTB
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "HuggingFace SmolVLM2 视频 LM 系列：256M 到 2.2B 视频指令版，最小视频语言模型，配 Highlight/XSPF 生成器。Apache-2.0。"
 tags: []
 ---

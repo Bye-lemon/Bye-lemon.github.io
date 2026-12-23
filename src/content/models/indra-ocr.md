@@ -26,6 +26,6 @@ hf_id: "datalab-to/indra-ocr"
 downloads: 7725
 likes: 533
 hf_last_modified: "2026-10-19T14:36:52.000Z"
-note: ""
+note: "Datalab Indra OCR：纯 CPU ONNX Runtime 的 PDF/图像转 Markdown/文本/JSON（带框坐标），无需 PyTorch/GPU，小模型分行检测 + 分文字体系识别。自定义 datalab-openrail-m 许可。"
 tags: []
 ---

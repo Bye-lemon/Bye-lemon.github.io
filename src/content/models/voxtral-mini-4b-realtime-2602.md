@@ -26,6 +26,6 @@ hf_id: "mistralai/Voxtral-Mini-4B-Realtime-2602"
 downloads: 1546100
 likes: 1061
 hf_last_modified: "2026-03-11T15:04:02.000Z"
-note: ""
+note: "Mistral Voxtral Mini 4B 实时版：原生流式架构 + 因果音频编码器，延迟 240ms~2.4s 可调，480ms 时即可比肩离线转写与实时 API，吞吐 12.5 tok/s。"
 tags: []
 ---

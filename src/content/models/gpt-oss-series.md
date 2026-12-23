@@ -28,6 +28,6 @@ collection_models: ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "OpenAI 首个开放权重推理系列：gpt-oss-120b（MXFP4 ~65GB）与 20b（~16GB），Agentic 任务与推理优化，harmony 响应格式。OpenAI 定制许可。"
 tags: []
 ---

@@ -26,7 +26,7 @@ hf_id: "topk-io/topk-embed-v1-small"
 downloads: 380
 likes: 14
 hf_last_modified: "2026-10-02T14:16:29.000Z"
-note: "Multi-Vector Search"
+note: "TopK 2B 多模态 late-interaction 检索器（Qwen3.5-2B 基座）：文本查文本与图像，MaxSim 打分保留 token/patch 级多向量，需 Ampere+ GPU bf16。Apache-2.0。"
 tags: []
 ---
 Multi-Vector Search

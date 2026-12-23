@@ -28,6 +28,6 @@ collection_models: ["HuggingFaceTB/SmolLM2-1.7B-Instruct", "HuggingFaceTB/SmolLM
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "HuggingFace SmolLM2 端侧系列：1.7B/360M/135M，Instruct 与 Base。Apache-2.0。"
 tags: []
 ---

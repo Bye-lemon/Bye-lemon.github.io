@@ -26,6 +26,6 @@ hf_id: "k2-fsa/OmniVoice"
 downloads: 4101530
 likes: 1708
 hf_last_modified: "2026-07-03T03:32:17.000Z"
-note: ""
+note: "k2-fsa（小米语音团队）OmniVoice：Qwen3-0.6B 基座的多语语音大模型，覆盖超百种语言与方言，统一 ASR/TTS/语音翻译等语音任务。"
 tags: []
 ---

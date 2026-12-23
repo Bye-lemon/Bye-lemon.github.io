@@ -28,6 +28,6 @@ collection_models: ["hotchpotch/bekko-embedding-v1-a8m", "hotchpotch/bekko-embed
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "hotchpotch 的紧凑多语 embedding 系列：8M/25M 激活参数的 LLM 式编码器（a8m/a25m 及预训练检查点），外加无 Transformer 的 bekko-static-embedding-v1；微调数据（含 hard-negatives、web 语料）全部开放。"
 tags: []
 ---

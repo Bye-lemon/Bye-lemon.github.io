@@ -28,6 +28,6 @@ collection_models: ["cl-nagoya/ruri-v3-310m", "cl-nagoya/ruri-v3-reranker-310m",
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "名古屋大学 cl-nagoya 日语向量：ModernBERT-Ja 基座，310m/130m/70m/30m 四档 + reranker-310m + 各尺寸预训练版，JMTEB 强势。"
 tags: []
 ---

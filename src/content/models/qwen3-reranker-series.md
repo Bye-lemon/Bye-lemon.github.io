@@ -28,6 +28,6 @@ collection_models: ["Qwen/Qwen3-Reranker-0.6B", "Qwen/Qwen3-Reranker-4B", "Qwen/
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Qwen3 官方重排系列：0.6B/4B/8B 三档，与 Qwen3-Embedding 配套构成「召回 + 精排」管线，支持用户自定义指令。Apache-2.0。"
 tags: []
 ---

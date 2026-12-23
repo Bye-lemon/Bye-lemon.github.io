@@ -28,6 +28,6 @@ org_models: ["Octen/Octen-WebGR-0.6B", "Octen/Octen-Embedding-8B", "Octen/Octen-
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Octen 开源向量系列：0.6B/4B/8B 三档稠密 embedding（含 INT8 版），另有 WebGR 网页检索专用变体，主打生产可用。"
 tags: []
 ---

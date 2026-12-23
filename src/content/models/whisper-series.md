@@ -28,6 +28,6 @@ collection_models: ["openai/whisper-large-v2", "openai/whisper-large", "openai/w
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "OpenAI Whisper 官方系列：tiny 到 large-v3 等英单语与多语检查点，ASR + 语音翻译标杆，38M~1.5B 参数。MIT。"
 tags: []
 ---

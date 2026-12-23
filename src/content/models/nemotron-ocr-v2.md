@@ -26,6 +26,6 @@ hf_id: "nvidia/nemotron-ocr-v2"
 downloads: 1995
 likes: 272
 hf_last_modified: "2026-05-22T04:58:32.000Z"
-note: ""
+note: "英伟达 Nemotron OCR v2：检测+识别+关系布局三模块的多语端到端 OCR，支持多行多块与自然场景文字、阅读顺序分析，隶属 NeMo Retriever 商用管线，2026-04-15 上线 NGC/Build。Nvidia Open Model License。"
 tags: []
 ---

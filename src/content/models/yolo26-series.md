@@ -26,6 +26,6 @@ hf_id: "Ultralytics/YOLO26"
 downloads: 27798
 likes: 267
 hf_last_modified: "2026-09-06T10:42:49.000Z"
-note: ""
+note: "Ultralytics YOLO26：检测/实例分割/语义分割/姿态/深度/OBB 一体，端到端无 NMS 路线，官方论文 2606.03748。AGPL-3.0。"
 tags: []
 ---

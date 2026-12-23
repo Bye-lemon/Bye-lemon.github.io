@@ -28,6 +28,6 @@ collection_models: ["microsoft/VibeVoice-1.5B", "microsoft/VibeVoice-Realtime-0.
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "微软 VibeVoice 前沿 TTS 系列：1.5B 长文本多人会话生成（最长 90 分钟、4 个角色），7.5Hz 连续语义+声学双 tokenizer + 扩散头；另有 Realtime-0.5B 流式版与 ASR/ASR-Streaming/BitNet 反向模型。MIT。"
 tags: []
 ---

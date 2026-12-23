@@ -28,6 +28,6 @@ collection_models: ["Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", "Qwen/Qwen3-TTS-12Hz
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Qwen3 官方 TTS 系列：12Hz 0.6B/1.7B Base、CustomVoice（零样本克隆）与 VoiceDesign（文字设计音色）三任务划分，配 Tokenizer。"
 tags: []
 ---

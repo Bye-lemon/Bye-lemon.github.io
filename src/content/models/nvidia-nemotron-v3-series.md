@@ -28,6 +28,6 @@ collection_models: ["nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-Base-BF16", "
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "英伟达 Nemotron v3 企业级开放模型：3.5 Super-VL 120B-A12B、Bolt 74B-A9B-24GB 等，NVFP4/GGUF 量化。NVIDIA Open Model License。"
 tags: []
 ---

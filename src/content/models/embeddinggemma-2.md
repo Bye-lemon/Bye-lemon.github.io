@@ -26,6 +26,6 @@ hf_id: "google/embeddinggemma-2"
 downloads: 562840
 likes: 3454
 hf_last_modified: "2026-10-28T07:19:46.000Z"
-note: ""
+note: "Google DeepMind 端侧多模态向量模型：740M 参数（文本 270M + 视觉 170M + 音频 300M），文本/图像/视频/音频统一映射到 768 维空间，面向手机/笔记本上的低延迟搜索、RAG、聚类。Apache-2.0。"
 tags: []
 ---

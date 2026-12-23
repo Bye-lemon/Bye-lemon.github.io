@@ -28,6 +28,6 @@ collection_models: ["sbintuitions/modernbert-ja-310m", "sbintuitions/modernbert-
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "SB Intuitions ModernBERT-Ja：ModernBERT 日语适配，310M/130M/70M/30m 四档。Apache-2.0。"
 tags: []
 ---

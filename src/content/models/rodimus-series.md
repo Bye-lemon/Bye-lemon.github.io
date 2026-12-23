@@ -28,6 +28,6 @@ collection_models: ["codefuse-ai/Rodimus-Plus-Coder-1.6B-Base", "codefuse-ai/Rod
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "蚂蚁 CodeFuse Rodimus：Plus-Coder 1.6B/4B 的 Base/Chat，代码模型系列。"
 tags: []
 ---

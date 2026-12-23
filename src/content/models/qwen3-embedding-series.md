@@ -28,6 +28,6 @@ collection_models: ["Qwen/Qwen3-Embedding-0.6B-GGUF", "Qwen/Qwen3-Embedding-0.6B
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Qwen3 官方向量系列：0.6B/4B/8B 三档，8B 居 MTEB 多语榜第一（70.58，2025-06），100+ 语言，32K 上下文，支持 MRL 自定义维度（32-4096）与指令感知。Apache-2.0。"
 tags: []
 ---

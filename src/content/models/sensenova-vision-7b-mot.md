@@ -26,6 +26,6 @@ hf_id: "sensenova/SenseNova-Vision-7B-MoT"
 downloads: 599
 likes: 117
 hf_last_modified: "2026-07-10T09:16:41.000Z"
-note: ""
+note: "商汤 SenseNova-Vision-7B-MoT：以视觉为统一中心的多模态生成 MoT 架构，配套 50M 样本 SenseNova-Vision-Corpus。CC-BY-NC-4.0。"
 tags: []
 ---

@@ -28,6 +28,6 @@ collection_models: ["mistralai/Timestral-209M", "mistralai/Timestral-123M", "mis
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Mistral Timestral 时序基础模型：5M/28M/123M/209M 四档，零样本概率预测。Apache-2.0。"
 tags: []
 ---

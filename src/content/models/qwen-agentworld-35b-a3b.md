@@ -26,6 +26,6 @@ hf_id: "Qwen/Qwen-AgentWorld-35B-A3B"
 downloads: 9143
 likes: 749
 hf_last_modified: "2026-06-25T07:24:16.000Z"
-note: ""
+note: "通义 Qwen-AgentWorld-35B-A3B：Qwen3.5-35B-A3B-Base 微调的 agent 环境模拟模型，配 AgentWorldBench。Apache-2.0。"
 tags: []
 ---

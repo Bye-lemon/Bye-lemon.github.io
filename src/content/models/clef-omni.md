@@ -26,6 +26,6 @@ hf_id: "Cloudflare/clef-omni"
 downloads: 9597
 likes: 157
 hf_last_modified: "2026-11-10T16:07:14.000Z"
-note: ""
+note: "Cloudflare Clef-Omni：Qwen3-Omni-30B-A3B-Instruct 微调的多模态模型，Cloudflare 出品。Apache-2.0。"
 tags: []
 ---

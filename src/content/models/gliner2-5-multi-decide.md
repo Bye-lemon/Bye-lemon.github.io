@@ -26,6 +26,6 @@ hf_id: "fastino/GLiNER2.5-multi-Decide"
 downloads: 11337
 likes: 76
 hf_last_modified: "2026-11-05T18:30:25.000Z"
-note: ""
+note: "Fastino GLiNER 2.5 Decision：NER 决定版，单 prompt 微调（Fastino Agent），NER 榜单 SOTA。Apache-2.0。"
 tags: []
 ---

@@ -26,6 +26,6 @@ hf_id: "FireRedTeam/FireRed-OCR"
 downloads: 7570
 likes: 167
 hf_last_modified: "2026-03-04T03:15:00.000Z"
-note: ""
+note: "FireRed 文档解析框架：把通用 LVLM 专项化为像素级结构解析专家，针对「结构幻觉」问题做空间预对齐 + 全图 Markdown 专项 SFT，OmniDocBench v1.5 端到端方案第一（92+ 分）。Apache-2.0。"
 tags: []
 ---

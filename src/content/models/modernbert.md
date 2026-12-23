@@ -28,6 +28,6 @@ collection_models: ["answerdotai/ModernBERT-base", "answerdotai/ModernBERT-large
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Answer.AI ModernBERT：现代化 BERT——架构改良 + 规模扩展，base/large 两档（论文 2412.13663）。Apache-2.0。"
 tags: []
 ---

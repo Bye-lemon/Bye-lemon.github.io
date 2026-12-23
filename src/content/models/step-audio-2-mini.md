@@ -26,6 +26,6 @@ hf_id: "stepfun-ai/Step-Audio-2-mini"
 downloads: 2703
 likes: 272
 hf_last_modified: "2026-02-14T09:32:03.000Z"
-note: ""
+note: "阶跃星辰 Step-Audio 2 mini：端到端音频理解+语音对话多模态 LLM，ASR/副语言理解/音色切换（RAG 检索语音），工具调用+RAG 降幻觉，Apache-2.0。"
 tags: []
 ---

@@ -26,6 +26,6 @@ hf_id: "ricoh-ai/Qwen-3-VL-Ricoh-8B-20260227"
 downloads: 105
 likes: 21
 hf_last_modified: "2026-03-30T03:51:30.000Z"
-note: ""
+note: "理光 Qwen3-VL 定制 8B：Qwen3-VL-8B-Instruct 微调，理光办公场景文档理解。gated 许可。"
 tags: []
 ---

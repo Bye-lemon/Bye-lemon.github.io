@@ -26,6 +26,6 @@ hf_id: "Cactus-Compute/needle3"
 downloads: 185234
 likes: 417
 hf_last_modified: "2026-11-05T21:25:58.000Z"
-note: ""
+note: "Cactus Compute Needle3：端侧工具调用/结构化抽取/文本嵌入三合一（<50MB），消费设备可跑。Apache-2.0。"
 tags: []
 ---

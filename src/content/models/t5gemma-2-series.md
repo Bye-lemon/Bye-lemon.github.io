@@ -28,6 +28,6 @@ collection_models: ["google/t5gemma-2-270m-270m", "google/t5gemma-2-4b-4b", "goo
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Google T5Gemma 2：270M/1B/4B encoder-decoder 系列（非生成式）。Gemma 许可。"
 tags: []
 ---

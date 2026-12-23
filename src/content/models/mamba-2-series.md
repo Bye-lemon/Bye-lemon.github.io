@@ -28,6 +28,6 @@ collection_models: ["state-spaces/mamba-2.8b-hf", "state-spaces/mamba-1.4b-hf", 
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "state-spaces Mamba-2 官方：370M 到 8B 的 Mamba-2 语言模型（transformers 兼容版），线性时间序列建模。Apache-2.0。"
 tags: []
 ---

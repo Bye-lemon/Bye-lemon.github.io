@@ -26,6 +26,6 @@ hf_id: "zai-org/GLM-TTS"
 downloads: 657
 likes: 352
 hf_last_modified: "2026-01-12T17:15:47.000Z"
-note: ""
+note: "智谱 GLM-TTS：可控、富表情的零样本 TTS，LLM 路线支持细粒度情感与风格控制，中英双语为主。MIT。"
 tags: []
 ---

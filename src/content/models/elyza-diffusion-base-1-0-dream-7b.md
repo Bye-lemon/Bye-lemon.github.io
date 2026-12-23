@@ -26,6 +26,6 @@ hf_id: "elyza/ELYZA-Diffusion-Base-1.0-Dream-7B"
 downloads: 248
 likes: 15
 hf_last_modified: "2026-01-15T09:14:37.000Z"
-note: ""
+note: "ELYZA 日语扩散 LLM：LLaDA 架构 7B 基座，日文生成质量优于同规模 AR 模型，支持逆向生成/编辑/续写/填空。非商用许可。"
 tags: []
 ---

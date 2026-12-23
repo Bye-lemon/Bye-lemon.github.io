@@ -28,6 +28,6 @@ collection_models: ["tokyotech-llm/Qwen3-Swallow-8B-RL-v0.2", "tokyotech-llm/Qwe
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "东京理工大 Qwen3-Swallow v0.2：Qwen3 8B/30B-A3B/32B 日语 SFT/RL 版。CC-BY-SA-4.0。"
 tags: []
 ---

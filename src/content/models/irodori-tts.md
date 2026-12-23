@@ -28,6 +28,6 @@ collection_models: ["Aratako/Irodori-TTS-v5-Small", "Aratako/Irodori-TTS-v5-Smal
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: "日语 TTS 开源系列（独立研究者 Aratako）。2026-12 新增 v5-Small（1.19B，RF-DiT）：架构/训练数据/控制接口全面重做——Voice 与 Style caption 分离、自由标签 [..] 与作用域标签 <tag>...</tag> 本地控制（对齐 fishaudio/drama-3 格式）、continuation 续写已有录音、单次最长 60 秒，集成 SilentCipher 隐形水印；语音克隆参考音频最长 120 秒。v4.1-Small 为上一代小模型，v4-Large 为大模型。"
+note: "Aratako 日语 TTS 系列：v4-Large（RF-DiT 扩散，文本+参考音频+描述统一，零样本克隆/文字设计音色/表情控制）、v4.1/v5-Small 及量化版，日语音色设计向。MIT（v4-Large 为 Gemma 许可）。"
 tags: ["tts", "japanese", "voice-cloning"]
 ---

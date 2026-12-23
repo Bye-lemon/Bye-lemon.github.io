@@ -26,6 +26,6 @@ hf_id: "StarDoc-AI/TeleOCR"
 downloads: 18767
 likes: 1319
 hf_last_modified: "2026-11-05T08:15:01.000Z"
-note: ""
+note: "TeleOCR（原 NaviDC-OCR）：~1.2B 轻量文档解析 VLM，统一数字文档与手机拍摄文档两种场景，2026-09-10 起以 TeleOCR 名义迭代。Apache-2.0。"
 tags: []
 ---

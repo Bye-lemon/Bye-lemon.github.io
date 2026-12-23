@@ -28,6 +28,6 @@ collection_models: ["microsoft/NextCoder-7B", "microsoft/NextCoder-14B", "micros
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "微软 NextCoder 代码编辑 LM：7B/14B/32B，Selective Knowledge Transfer 训练法 + 配套数据集（论文 2503.03656）。MIT。"
 tags: []
 ---

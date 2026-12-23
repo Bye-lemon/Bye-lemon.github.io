@@ -28,6 +28,6 @@ collection_models: ["hotchpotch/open-provence-reranker-xsmall-v1", "hotchpotch/o
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Provence 风格重排-剪枝模型的全开源实现：重排同时剔除不相关上下文，有 xsmall / gte-modernbert-base / large 各档，适合长上下文 RAG 压缩。MIT。"
 tags: []
 ---

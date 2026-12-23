@@ -26,6 +26,6 @@ hf_id: "sbintuitions/sarashina2.2-vision-3b"
 downloads: 1057
 likes: 20
 hf_last_modified: "2026-08-31T02:17:46.000Z"
-note: ""
+note: "SB Intuitions Sarashina2.2 Vision 3B：日语视觉语言模型。gated 许可。"
 tags: []
 ---

@@ -28,6 +28,6 @@ collection_models: ["openbmb/MiniCPM-V-4.7-35B-A3B", "openbmb/MiniCPM-V-4.7-35B-
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "OpenBMB MiniCPM-V 4.7：端侧多模态新章——35B-A3B（含 DSpark 数据蒸馏版）与 1B，GGUF 量化。Apache-2.0。"
 tags: []
 ---

@@ -28,6 +28,6 @@ collection_models: ["BAAI/BGE-VL-base", "BAAI/BGE-VL-large", "BAAI/BGE-VL-MLLM-S
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "BAAI 多模态检索系列（MegaPairs 数据配套发布）：BGE-VL-base/large、MLLM-S1/S2 与 v1.5 各变体，大规模图文对训练，主攻视觉文档与图文检索。论文 2412.14475。"
 tags: []
 ---

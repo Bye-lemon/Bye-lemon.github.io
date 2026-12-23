@@ -26,6 +26,6 @@ hf_id: "mistralai/Shieldstral-1.0-3B"
 downloads: 89418
 likes: 314
 hf_last_modified: "2026-08-05T10:06:52.000Z"
-note: ""
+note: "Mistral Shieldstral 1.0 3B：策略自适应多模态安全分类器——自然语言策略即时切换（免重训），文/图/图文三模态，实时边缘审核。Mistral Modified MIT。"
 tags: []
 ---

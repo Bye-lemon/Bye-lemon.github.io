@@ -26,6 +26,6 @@ hf_id: "BAAI/bge-code-v1"
 downloads: 3428
 likes: 55
 hf_last_modified: "2025-05-20T02:47:59.000Z"
-note: ""
+note: "BAAI FlagEmbedding 代码检索向量模型：中英文自然语言查询检索 20 种编程语言代码，同时保持与同规模文本向量相当的文本/多语检索能力，适合代码搜索与混合检索管线。Apache-2.0。"
 tags: []
 ---

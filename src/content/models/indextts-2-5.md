@@ -26,6 +26,6 @@ hf_id: "IndexTeam/IndexTTS-2.5"
 downloads: 30800
 likes: 275
 hf_last_modified: "2026-08-12T07:23:44.000Z"
-note: ""
+note: "IndexTTS-2.5：B 站系零样本语音克隆，单样本音色复刻 + 情感可控，支持中日英西阿等语言。自定义许可。"
 tags: []
 ---

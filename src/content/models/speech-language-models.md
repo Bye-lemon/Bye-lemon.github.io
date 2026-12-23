@@ -28,6 +28,6 @@ collection_models: ["reazon-research/japanese-hubert-base-k2-rs35kh-bpe", "reazo
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Reazon 日语语音语言模型集合：japanese-wav2vec2、HuBERT、Zipformer 等自监督基座（rs35kh 词表/BPE），基于 ReazonSpeech 语料训练。"
 tags: []
 ---

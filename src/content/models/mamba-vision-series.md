@@ -28,6 +28,6 @@ collection_models: ["nvidia/MambaVision-L3-512-21K", "nvidia/MambaVision-L3-256-
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "英伟达 MambaVision 混合 Mamba-Transformer 视觉骨干：T/S/B/L/L2/L3 多档，1K 与 21K 预训练。BSD-3-Clause。"
 tags: []
 ---

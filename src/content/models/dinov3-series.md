@@ -28,6 +28,6 @@ collection_models: ["facebook/dinov3-vit7b16-pretrain-lvd1689m", "facebook/dinov
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Meta DINOv3 自监督视觉基座（论文 2508.10104）：ViT 与 ConvNeXt 多档（tiny 到 7B），密集特征免微调即超 SOTA，1K/21K 预训练版本。"
 tags: []
 ---

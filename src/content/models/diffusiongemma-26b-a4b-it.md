@@ -26,6 +26,6 @@ hf_id: "google/diffusiongemma-26B-A4B-it"
 downloads: 648032
 likes: 1329
 hf_last_modified: "2026-11-16T10:03:36.000Z"
-note: ""
+note: "Google DeepMind 扩散版 Gemma：26B A4B MoE，离散扩散生成——块级自回归多画布并行去噪，多模态输入（文/图/视频）生成文本，吞吐显著高于自回归。Gemma 许可。"
 tags: []
 ---

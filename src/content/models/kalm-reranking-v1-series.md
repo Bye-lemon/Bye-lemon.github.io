@@ -28,6 +28,6 @@ collection_models: ["KaLM-Embedding/KaLM-Reranker-V1-Nano", "KaLM-Embedding/KaLM
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "KaLM 重排系列（Lychee）：Nano/Small/Large 三档及 R2 修订版，配 KaLM-Jev 与训练数据开源，另有 GGUF 量化版。"
 tags: []
 ---

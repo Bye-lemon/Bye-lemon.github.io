@@ -26,6 +26,6 @@ hf_id: "elyza/ELYZA-Thinking-1.0-llm-jp-4-33b"
 downloads: 914
 likes: 12
 hf_last_modified: "2026-10-02T10:27:37.000Z"
-note: ""
+note: "ELYZA × llm-jp 联调日语推理模型：LLM-jp-4-33b 基座 + 大规模日语思考数据 SFT，日语思考链强。"
 tags: []
 ---

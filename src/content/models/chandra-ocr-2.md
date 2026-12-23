@@ -26,6 +26,6 @@ hf_id: "datalab-to/chandra-ocr-2"
 downloads: 1336330
 likes: 607
 hf_last_modified: "2026-06-26T10:30:43.000Z"
-note: ""
+note: "Datalab 新一代 SOTA OCR：图像与 PDF 转 Markdown/HTML/JSON 并保留版式，提供开源权重与托管 API（后者精度与速度更高）。OpenRAIL 许可。"
 tags: []
 ---

@@ -26,6 +26,6 @@ hf_id: "stepfun-ai/Step-Audio-EditX"
 downloads: 2095
 likes: 147
 hf_last_modified: "2026-02-14T09:34:10.000Z"
-note: ""
+note: "阶跃星辰 Step-Audio-EditX：语音编辑模型，情感、说话风格、副语言编辑 + 多音发音控制，配 Step-Audio-Tokenizer 与 Edit-Benchmark。Apache-2.0。"
 tags: []
 ---

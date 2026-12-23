@@ -26,6 +26,6 @@ hf_id: "hotchpotch/japanese-splade-v2"
 downloads: 4485
 likes: 17
 hf_last_modified: "2024-12-23T20:51:48.000Z"
-note: ""
+note: "高性能日语 SPLADE 稀疏检索模型：文本转稀疏词权向量，可与稠密向量混合检索互补；训练基于 YAST，YASEM 可直接推理并查看词权重。MIT。"
 tags: []
 ---

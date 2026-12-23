@@ -26,6 +26,6 @@ hf_id: "FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
 downloads: 156158
 likes: 687
 hf_last_modified: "2026-02-03T07:58:17.000Z"
-note: ""
+note: "通义 Fun-CosyVoice 3.0：0.5B 的 LLM 式 TTS，9 种常用语言 + 18+ 中文方言零样本克隆，双向流式文本进/音频出，最低 150ms 延迟。Apache-2.0。"
 tags: []
 ---

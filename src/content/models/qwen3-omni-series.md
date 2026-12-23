@@ -28,6 +28,6 @@ collection_models: ["Qwen/Qwen3-Omni-30B-A3B-Captioner", "Qwen/Qwen3-Omni-30B-A3
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "通义千问 Qwen3-Omni 全模态系列：30B-A3B Instruct/Thinking/Captioner 与 Demo 版，文/图/音频/视频全模态理解生成（论文 2509.17765）。Apache-2.0。"
 tags: []
 ---

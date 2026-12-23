@@ -26,6 +26,6 @@ hf_id: "AxiomicLabs/GPT-X3-150M"
 downloads: 2514
 likes: 105
 hf_last_modified: "2026-10-25T03:19:45.000Z"
-note: ""
+note: "Axiomic GPT-X3：150M 参数 GPT 小模型，科学计算语料预训练。MIT。"
 tags: []
 ---

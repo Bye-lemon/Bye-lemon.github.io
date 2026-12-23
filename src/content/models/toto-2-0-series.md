@@ -28,6 +28,6 @@ collection_models: ["Datadog/Toto-2.0-4m", "Datadog/Toto-2.0-22m", "Datadog/Toto
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Datadog Toto 2.0 时序模型：4M/22M/313M/1B/2.5B 五档，可观测性数据优化。Apache-2.0。"
 tags: []
 ---

@@ -28,6 +28,6 @@ collection_models: ["vllm-sr/d3-ultra", "vllm-sr/d3-turbo", "vllm-sr/d3", "vllm-
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "vLLM-SR Decision 3.0 多模态决策基础模型：d3-ultra/turbo/d3/flash/mini/nano 六档。"
 tags: []
 ---

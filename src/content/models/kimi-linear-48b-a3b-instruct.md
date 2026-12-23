@@ -26,6 +26,6 @@ hf_id: "moonshotai/Kimi-Linear-48B-A3B-Instruct"
 downloads: 48989
 likes: 618
 hf_last_modified: "2025-12-16T14:50:08.000Z"
-note: ""
+note: "Moonshot Kimi Linear 48B-A3B：线性注意力架构 MoE，512K 上下文，Gated DeltaNet + MoE 组合。"
 tags: []
 ---

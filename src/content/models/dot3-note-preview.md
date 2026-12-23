@@ -26,6 +26,6 @@ hf_id: "dots-studio/dots3-note-prev"
 downloads: 4534
 likes: 295
 hf_last_modified: "2026-08-15T08:00:55.000Z"
-note: ""
+note: "dots-ai dots3-note 预览版：280B/16B active MoE，512K 上下文，文/图/视频/音频四模态理解，面向工具调用与多步 agent 工作流。Apache-2.0。"
 tags: []
 ---

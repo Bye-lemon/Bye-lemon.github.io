@@ -28,6 +28,6 @@ collection_models: ["nvidia/Nemotron-3-Embed-1B-NVFP4", "nvidia/Nemotron-3-Embed
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "英伟达 Nemotron 3 向量系列：1B（BF16/NVFP4 量化）与 8B 多模态 embedding，基座 Ministral-3，面向文档与图像检索。Nvidia Open Model License。"
 tags: []
 ---

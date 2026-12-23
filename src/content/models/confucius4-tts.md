@@ -26,6 +26,6 @@ hf_id: "netease-youdao/Confucius4-TTS"
 downloads: 1881
 likes: 47
 hf_last_modified: "2026-11-04T16:05:32.000Z"
-note: ""
+note: "网易有道子曰 TTS：多语跨语零样本克隆引擎（中英日韩德法等），一个音色任意语言，支持流式。自定义许可。"
 tags: []
 ---

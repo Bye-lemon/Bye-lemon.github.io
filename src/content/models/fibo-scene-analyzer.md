@@ -26,6 +26,6 @@ hf_id: "briaai/fibo-scene-analyzer"
 downloads: 236
 likes: 55
 hf_last_modified: "2026-10-05T16:04:28.000Z"
-note: ""
+note: "Bria FIBO 场景分析器：Qwen3.6-35B-A3B 微调，输出统一场景描述（概述+检测+关键点+OCR+物体细节），支撑其文生图提示词链路。CC-BY-NC-4.0。"
 tags: []
 ---

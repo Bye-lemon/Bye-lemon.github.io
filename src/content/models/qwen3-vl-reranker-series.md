@@ -28,6 +28,6 @@ collection_models: ["Qwen/Qwen3-VL-Reranker-2B", "Qwen/Qwen3-VL-Reranker-8B"]
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: ""
+note: "Qwen3-VL 多模态重排：2B/8B，对任意图文混合的 query-document 对打相关性分数，与 Qwen3-VL-Embedding 串联使用。Apache-2.0。"
 tags: []
 ---

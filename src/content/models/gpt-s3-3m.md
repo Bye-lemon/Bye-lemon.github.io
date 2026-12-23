@@ -26,6 +26,6 @@ hf_id: "AxiomicLabs/GPT-S3-3M"
 downloads: 892
 likes: 13
 hf_last_modified: "2026-10-10T00:32:53.000Z"
-note: ""
+note: "Axiomic GPT-S3：3M 参数纳米级 GPT，科学计算物理建模预训练，极致端侧/教学演示用。MIT。"
 tags: []
 ---

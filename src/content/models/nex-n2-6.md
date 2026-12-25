@@ -15,10 +15,10 @@ size_class: "100B-1T"
 params: "≈321B（FP8）"
 context_length: ""
 family: "Nex-N"
-base: "GLM-5.3-Flash"
+base: ""
 license: "Apache-2.0"
 author: "Nex-AGI"
-updated: "2026-12-04"
+updated: "2026-12-25"
 published: "2026-12"
 paper: ""
 link: "https://huggingface.co/nex-agi/Nex-N2.6"
@@ -28,7 +28,7 @@ downloads: ""
 likes: ""
 hf_last_modified: ""
 note: "基于 GLM-5.3-Flash 的多模态 agentic 模型：面向 computer use、编码与工具型长程任务；重点修复重复推理（16%→1.6%）与工具列表遵循（100%），OSWorld 83.0。Apache-2.0。"
-tags: ["nex-agi", "agentic", "computer-use", "tool-use", "glm-base"]
+tags: ["nex-agi", "agentic", "computer-use", "tool-use"]
 ---
 
 # Nex-N2.6

@@ -15,10 +15,10 @@ size_class: "100B-1T"
 params: "321B total（288 专家，8 active/token）"
 context_length: ""
 family: "Hydra"
-base: "zai-org/GLM-5.3-Flash"
+base: ""
 license: "MIT"
 author: "Perplexity AI"
-updated: "2026-12-23"
+updated: "2026-12-25"
 published: "2026-12"
 paper: "https://arxiv.org/abs/2612.35149"
 link: "https://huggingface.co/perplexity-ai/hydra-1-flash"
@@ -27,7 +27,7 @@ downloads: 1698
 likes: 308
 hf_last_modified: "2026-12-22T22:24:18.000Z"
 note: "Perplexity 开放权重的多智能体 Deep Research 模型：GLM-5.3-Flash 基座纯 RL 后训练（rank-32 LoRA + CISPO，无智能体间监督），异步多 peer 共享权重、经共享 message board 协调，在 JS sandbox 里跑搜索与代码。WANDR K=1 超 Claude Sonnet 5.5，K=4 达 80.6% 且降延迟；Legal Research Bench v2 开放权重第一。MIT。"
-tags: ["perplexity", "deep-research", "agent", "multi-agent", "rl", "cispo", "web-research", "moe", "glm-5.3", "mit"]
+tags: ["perplexity", "deep-research", "agent", "multi-agent", "rl", "cispo", "web-research", "moe", "mit"]
 ---
 
 ## Overview

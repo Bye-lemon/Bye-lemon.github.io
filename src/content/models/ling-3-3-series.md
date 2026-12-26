@@ -28,7 +28,7 @@ collection_models: ["inclusionAI/Ling-3.3-flash", "inclusionAI/Ling-3.3-flash-ds
 downloads: ""
 likes: ""
 hf_last_modified: ""
-note: "InclusionAI Ling 3.3 多模态 MoE 系列：flash 560B/25B 旗舰（同规模下 AA Intelligence Index v5.1.1 41 分，较 3.2-flash 的 30 提升 11 分），1M 原生上下文，文本/图像/视频输入；dspark 为配套投机解码草稿模型。本条目替换 Ling 3.2 Series（flash 生态位）；3.2-air（124B/5.5B 轻量档）无后继，保留独立条目。"
+note: "InclusionAI Ling 3.3 多模态 MoE 系列：flash 560B/25B 旗舰（同规模下 AA Intelligence Index v5.1.1 41 分，较 3.2-flash 的 30 提升 11 分），1M 原生上下文，文本/图像/视频输入；dspark 为配套投机解码草稿模型。本条目替换 Ling 3.2 Series（air 与 flash 一并移除）。MIT。"
 tags: ["moe", "vlm", "hybrid-linear-attention", "kda", "inclusionai", "long-context"]
 ---
 
@@ -79,7 +79,7 @@ Ling 3.3 是 InclusionAI Ling 主线的新一代原生多模态 MoE 系列（202
 ## 局限
 
 - 具体训练配比未公开，提升归因依赖官方 benchmark 口径。
-- 560B/25B 体量仍需 8×141GB 级部署，轻量场景请看 Ling-3.2-air（124B/5.5B，本站保留条目）。
+- 560B/25B 体量仍需 8×141GB 级部署，轻量算力场景暂无本代选项。
 
 ## Links
 

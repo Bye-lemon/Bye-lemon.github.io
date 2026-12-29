@@ -18,7 +18,7 @@ family: "MAGI"
 base: ""
 license: "Apache-2.0"
 author: "Sand AI"
-updated: "2026-08-05"
+updated: "2026-12-29"
 published: "2026-08"
 paper: ""
 link: "https://huggingface.co/sand-ai/MAGI-2-preview"
@@ -66,6 +66,7 @@ MAGI-2 Preview 是 Sand AI 的 114B 参数统一音视频生成模型，基于 *
 ## Links
 
 - Hugging Face：https://huggingface.co/sand-ai/MAGI-2-preview
+- 后继开放权重旗舰：**MAGI-2**（482B / ~27B 激活，MAGI Model Community License，非商用限制严格；见本站条目）
 - 技术博客：https://sand.ai/blog/magi-2-preview
 - GitHub：https://github.com/SandAI-org/MAGI-1（推理代码）
 - Docker 镜像：sandai/magi-2-preview

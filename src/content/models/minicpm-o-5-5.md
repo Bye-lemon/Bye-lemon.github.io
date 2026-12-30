@@ -76,6 +76,5 @@ TechDay 现场口径另有 OmniLiveAct 37（Gemini 4 Live 6.3）、tau-Voice 87.
 ## Links
 
 - 模型：https://huggingface.co/openbmb/MiniCPM-o-5_5
-- GitHub：https://github.com/OpenBMB/MiniCPM-o
-- 前代（本站）：MiniCPM-o 4.5（9.4B dense，手机级本地实时，保留——小参数形态 5.5 未覆盖）
+- GitHub：https://github.com/OpenBMB/MiniCPM-o（版本与发布历史）
 - 同源对照（本站）：MiniCPM-V 4.7（视觉语言）、MiniCPM5 Series（纯文本）

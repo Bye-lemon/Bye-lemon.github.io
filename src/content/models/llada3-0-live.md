@@ -85,4 +85,3 @@ LLaDA3.0-Live 是蚂蚁集团（Inclusion AI / AntAfu / Venus Team）开源的**
 - 技术报告：https://arxiv.org/abs/2612.44721
 - 发布博客：https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/
 - 硬件要求：https://huggingface.co/inclusionAI/LLaDA3.0-Live/blob/main/docs/requirements.md
-- 同源对照（本站）：LLaDA2.2-flash（102.9B 文本扩散 LLM，同团队，模态不同，不互相替代）
